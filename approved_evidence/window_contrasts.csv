@@ -1,0 +1,5 @@
+model,opportunities,pressures,players,games,low_depth_high_lateral_pct,high_depth_low_lateral_pct,joint_profile_spread_pp,se_pp,ci_lower_pp,ci_upper_pp,interval_status,context_fields,all_cells_sufficient_support
+1s full | frozen primary,47587,4020,66,688,3.075676439957805,14.512557091860598,11.436880651902793,0.883158387419102,9.70592201991693,13.167839283888657,AVAILABLE,lined_up_position; formation_model; season,True
+1s common | original bins,39008,3581,66,687,4.058951000012511,14.421095832233446,10.362144832220935,0.9356691563470757,8.52826698433574,12.196022680106129,AVAILABLE,lined_up_position; formation_model; season,True
+1s common | re-binned,39008,3581,66,687,4.203281357153579,14.426253440998124,10.222972083844546,0.9882488963506906,8.286039839235789,12.159904328453303,AVAILABLE,lined_up_position; formation_model; season,True
+2s common | re-binned,39008,3581,66,687,3.740700229443811,12.409670716938066,8.668970487494256,1.226832353478911,6.264423259607144,11.073517715381369,AVAILABLE,lined_up_position; formation_model; season,True

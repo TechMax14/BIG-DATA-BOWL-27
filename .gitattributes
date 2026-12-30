@@ -1,0 +1,5 @@
+# Avoid line-ending changes to source-fingerprint inputs on clone.
+code/** -text
+approved_evidence/** -text
+reproduce.py -text
+source_sha256.json -text

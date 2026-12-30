@@ -1,0 +1,32 @@
+# Competition data and intermediate datasets
+data/competition/
+data/processed/
+
+# Generated outputs pending review
+outputs/
+approved_evidence/
+
+# Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Private credentials and local configuration
+.env
+kaggle.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Approved private publication archive
+submission/approved_v5/
+submission/approved_v5_exports/
+visuals/
+
+# Private frozen publication source assets
+code/src/submission/v3_assets/
+code/src/submission/v5_assets/
+submission/replay/

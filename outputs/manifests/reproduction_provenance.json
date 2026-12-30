@@ -1,0 +1,10 @@
+{
+  "approved_historical_html_sha256": "a20750d6191c2adb554c47ef611ee615e6e077a92ba90b1fe9a68c1680d42fa9",
+  "kaggle_markdown_baseline_sha256": "2ebd630bbc046f0d458c81603939ce9daba9d85a93d0c5687e488443d2fb4423",
+  "portable_markdown_sha256": "78f852d21fa6978237ee9b96f9306117102b8755783d5557237f559ac4eb71cc",
+  "portable_markdown_adaptation": "Title and subtitle added; 9 image URLs replaced with repository-relative paths; narrative unchanged.",
+  "source_code_fingerprints": "source_sha256.json",
+  "reproduction_scope": "Principal historical count/numeric checkpoints; supporting evidence; exact frozen HTML. Historical row-level parity not checked.",
+  "local_python": "3.13.1",
+  "publication_status": "Private staging; no public release approved."
+}

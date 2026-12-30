@@ -1,0 +1,9 @@
+# Direct dependency versions reported from the original local Python 3.13.1 environment.
+# Recorded for parity; installation on Kaggle or a clean environment is not yet verified.
+matplotlib==3.10.3
+numpy==2.4.2
+pandas==3.0.0
+scikit-learn==1.7.0
+scipy==1.15.3
+seaborn==0.13.2
+statsmodels==0.15.0
