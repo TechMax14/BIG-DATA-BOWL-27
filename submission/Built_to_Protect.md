@@ -164,11 +164,11 @@ What if we combined the Pass Rush Drop, Five-Yard Wave and Pass Protection Mirro
 Rather than simply measuring speed, APP would evaluate pass sets, cue responses, directional changes, and control of assigned space.
 
 **F07 | The Adaptive Pass Protection Test**
-![](../visuals/figures/F07_APP_position_protocol.png)
+![](../visuals/animations/F07_APP_position_demo.gif)
 *Proposed non-contact task; illustrative left and right assignments and adjustable depth bands. Paths, widths and timing are not measured or validated; the center straight-set option is a candidate third task.*
 
-**F07b | APP demonstration**
-![](../visuals/animations/F07_APP_position_demo.gif)
+**F07b | APP protocol and position-specific assignments**
+![](../visuals/figures/F07_APP_position_protocol.png)
 Four stages:
 - **Set:** From a position-appropriate stance, acquire an assigned pass-set depth.
 - **Respond:** On a coach's cue, move laterally while maintaining that depth.
