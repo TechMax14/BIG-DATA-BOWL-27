@@ -2,6 +2,8 @@
 
 *Exploring pass protection through Combine and NFL player tracking.*
 
+![Built to Protect](../visuals/thumbnails/Built_to_Protect_Midnight.png)
+
 What movements help make an NFL pass protector effective? Is it how quickly a lineman gets out of his stance, how smoothly he moves laterally, or how well he adjusts when a defender changes direction? And can the NFL Scouting Combine help us identify those capabilities before a prospect ever plays an NFL snap?
 
 Athletic ability is only part of the equation. Centers, guards and tackles face different assignments, defenders and protection schemes. Moving quickly is valuable, but moving effectively within an assignment is what matters on Sundays.
