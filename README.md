@@ -17,9 +17,9 @@ This project studies early pass-protection movement and pressure, compares movem
 
 ## Read the research
 
-- [Interactive HTML submission](submission/Built_to_Protect.html) — download and open in a browser for the full interactive experience.
+- [Interactive HTML submission]([submission/Built_to_Protect.html](https://techmax14.github.io/BIG-DATA-BOWL-27/?utm_source=chatgpt.com)) — download and open in a browser for the full interactive experience.
 
-- [Competition writeup](submission/Built_to_Protect.md) — portable Markdown presentation.
+- [Competition writeup]([submission/Built_to_Protect.md](https://github.com/TechMax14/BIG-DATA-BOWL-27/blob/main/submission/Built_to_Protect.md?utm_source=chatgpt.com)) — portable Markdown presentation.
 - [Scientific appendix](notebooks/Built_to_Protect_A_Big_Ugly_Appendix.ipynb) — methods, evidence, limitations, and sources.
 - [Measurement dictionary](docs/Measurement_Dictionary.md) — definitions and units.
 - [Reproduction guide](docs/Reproduction.md) — setup, commands and verification scope.
