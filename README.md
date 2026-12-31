@@ -17,12 +17,12 @@ This project studies early pass-protection movement and pressure, compares movem
 
 ## Read the research
 
-- [Interactive HTML submission](submission/Built_to_Protect.html) — download and open in a browser for the full interactive experience.
-
-- [Competition writeup](submission/Built_to_Protect.md) — portable Markdown presentation.
-- [Scientific appendix](notebooks/Built_to_Protect_A_Big_Ugly_Appendix.ipynb) — methods, evidence, limitations, and sources.
+- [Interactive HTML submission](https://techmax14.github.io/BIG-DATA-BOWL-27/) — full interactive research article with animations, figures, and player comparisons.
+- [Competition writeup](https://techmax14.github.io/BIG-DATA-BOWL-27/writeup.html) — standalone Kaggle competition article.
+- [Scientific appendix — Kaggle](https://www.kaggle.com/code/maxfish/built-to-protect-a-big-ugly-appendix) — methods, evidence, limitations, and sources.
+- [Scientific appendix — GitHub](notebooks/Built_to_Protect_A_Big_Ugly_Appendix.ipynb) — repository copy of the notebook.
 - [Measurement dictionary](docs/Measurement_Dictionary.md) — definitions and units.
-- [Reproduction guide](docs/Reproduction.md) — setup, commands and verification scope.
+- [Reproduction guide](docs/Reproduction.md) — setup, commands, and verification scope.
 
 The approved interactive HTML can be rebuilt from its separately authorized frozen publication sources. The Kaggle writeup, notebook and publication links will be added once reviewed and available.
 

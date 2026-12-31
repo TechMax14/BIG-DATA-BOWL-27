@@ -2,6 +2,8 @@
 
 *Exploring pass protection through Combine and NFL player tracking.*
 
+![Built to Protect](../visuals/thumbnails/Built_to_Protect_Midnight.png)
+
 What movements help make an NFL pass protector effective? Is it how quickly a lineman gets out of his stance, how smoothly he moves laterally, or how well he adjusts when a defender changes direction? And can the NFL Scouting Combine help us identify those capabilities before a prospect ever plays an NFL snap?
 
 Athletic ability is only part of the equation. Centers, guards and tackles face different assignments, defenders and protection schemes. Moving quickly is valuable, but moving effectively within an assignment is what matters on Sundays.
@@ -164,11 +166,11 @@ What if we combined the Pass Rush Drop, Five-Yard Wave and Pass Protection Mirro
 Rather than simply measuring speed, APP would evaluate pass sets, cue responses, directional changes, and control of assigned space.
 
 **F07 | The Adaptive Pass Protection Test**
-![](../visuals/figures/F07_APP_position_protocol.png)
+![](../visuals/animations/F07_APP_position_demo.gif)
 *Proposed non-contact task; illustrative left and right assignments and adjustable depth bands. Paths, widths and timing are not measured or validated; the center straight-set option is a candidate third task.*
 
-**F07b | APP demonstration**
-![](../visuals/animations/F07_APP_position_demo.gif)
+**F07b | APP protocol and position-specific assignments**
+![](../visuals/figures/F07_APP_position_protocol.png)
 Four stages:
 - **Set:** From a position-appropriate stance, acquire an assigned pass-set depth.
 - **Respond:** On a coach's cue, move laterally while maintaining that depth.
